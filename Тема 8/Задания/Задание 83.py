@@ -1,4 +1,8 @@
 # Решение
+import itertools
+
+count = 0
+for s in itertools.product('Б,К,Ф,Ц', repeat=5):
 
 
 

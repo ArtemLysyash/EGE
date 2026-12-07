@@ -1,6 +1,12 @@
 # Решение
-
-
+for n in range(100, 1000):
+    b = bin(n)[2:]
+    b = b.replace('0', '*').replace('1', '0').replace('*', '1')
+    r = int(b, 2)
+    z = n - r
+    if z == 999:
+        print(n)
+        break
 
 
 
